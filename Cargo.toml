@@ -12,10 +12,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-[workspace]
-resolver = "2"
-members = [
-  "googletest_macro",
-  "googletest",
-  "integration_tests",
-]
+# [workspace]
+# resolver = "2"
+# members = [
+#   "googletest_macro",
+#   "googletest",
+#   "integration_tests",
+# ]
